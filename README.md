@@ -1,16 +1,165 @@
-## Hi there 👋
+# Hi , I'm Nivya Mahajan
 
-<!--
-**mahajannivya/mahajannivya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Profile Summary
 
-Here are some ideas to get you started:
+I am a Computer Science undergraduate with a strong interest in Full Stack and Backend Development. My primary expertise lies in Java, Spring Boot, REST APIs, Hibernate, and MySQL. I enjoy building scalable web applications, solving Data Structures and Algorithms problems, and learning software engineering best practices.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, I am focused on strengthening my problem-solving skills, exploring system design concepts, and building industry-level projects that solve real-world problems.
+
+*  Aspiring Software Development Engineer (SDE)
+*  Currently learning System Design, Spring Security, and Advanced DSA
+*  Passionate about Backend Engineering and Full Stack Development
+*  Seeking Software Development and Backend Development Internship Opportunities
+
+---
+
+## Education
+
+### Bachelor of Technology (B.Tech) - Computer Science & Engineering
+
+**Sardar Beant Singh State University (SBSSU)**
+
+* Current Student
+* Relevant Coursework:
+
+  * Data Structures & Algorithms
+  * Object-Oriented Programming
+  * Database Management Systems
+  * Operating Systems
+  * Computer Networks
+  * Software Engineering
+
+### Higher Secondary Education
+
+**MCM DAV Public School, Pathankot**
+
+* Higher Secondary Percentage: **94.2%**
+
+---
+
+## Technical Skills
+
+### Full Stack Development
+
+* Full Stack Web Application Development
+* RESTful API Development
+* Authentication & Authorization
+* Database Design and Integration
+* MVC Architecture
+* Responsive Web Design
+
+### Frontend Technologies
+
+* HTML5
+* CSS3
+* JavaScript
+* Bootstrap
+* JSP
+
+### Backend Technologies
+
+* Java
+* Spring Framework
+* Spring Boot
+* Spring MVC
+* Hibernate
+* JPA
+* JDBC
+* REST APIs
+
+### Databases
+
+* MySQL
+* SQL
+
+### Tools & Platforms
+
+* Git
+* GitHub
+* Maven
+* IntelliJ IDEA
+* Postman
+* VS Code
+
+### Computer Science Fundamentals
+
+* Data Structures & Algorithms
+* Object-Oriented Programming (OOP)
+* Database Management Systems (DBMS)
+* Operating Systems (OS)
+* Computer Networks (CN)
+* Software Engineering
+* Design Patterns
+* System Design Fundamentals
+
+---
+
+## Projects
+
+### AI Interview Simulator
+
+An AI-powered mock interview platform designed to simulate real interview experiences through voice and text-based interactions.
+
+**Key Features:**
+
+* AI-based interview evaluation
+* Voice interaction support
+* Recruiter dashboard
+* Performance analytics
+* JWT Authentication
+* Anti-cheating system
+* Fullscreen enforcement
+* Camera monitoring
+* Tab-switch detection
+
+**Tech Stack:** Java, Spring Boot, Spring Security, Hibernate, MySQL, HTML, CSS, JavaScript
+
+---
+
+### CodeSphere - Real-Time Collaborative Code Editor
+
+A collaborative coding platform that allows multiple users to edit code simultaneously with real-time synchronization.
+
+**Key Features:**
+
+* Live collaborative editing
+* WebSocket-based communication
+* Room-based coding sessions
+* Real-time synchronization
+
+**Tech Stack:** Java, Spring Boot, WebSocket, STOMP, MySQL
+
+---
+
+### Academics Record System
+
+A role-based academic management system for students, teachers, and administrators.
+
+**Key Features:**
+
+* Student result management
+* Teacher dashboard
+* Admin dashboard
+* Record management
+* Authentication and authorization
+
+**Tech Stack:** Java, Spring MVC, Hibernate, MySQL
+
+---
+
+## Achievements
+
+* Qualified GATE 
+* Built multiple full-stack projects using Java and Spring technologies
+* Achieved CGPA of 9.63/10.
+---
+
+## Connect With Me
+
+* GitHub: https://github.com/mahajannivya
+* LinkedIn: www.linkedin.com/in/nivya-mahajan
+* Email: mahajannivya@gmail.com
+
+---
+
+Thank you for visiting my profile. Feel free to explore my repositories and connect with me.

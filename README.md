@@ -19,7 +19,8 @@ I enjoy solving complex problems through code, exploring software engineering pr
 
 **Sardar Beant Singh State University (SBSSU)**
 
-* Current Student
+* Graduation year : 2022-2026
+* CGPA : 9.52
 * Relevant Coursework:
 
   * Data Structures & Algorithms

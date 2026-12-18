@@ -152,7 +152,6 @@ A role-based academic management system for students, teachers, and administrato
 
 * Qualified GATE 
 * Built multiple full-stack projects using Java and Spring technologies
-* Achieved CGPA of 9.63/10.
 ---
 
 ## Connect With Me

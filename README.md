@@ -2,15 +2,15 @@
 
 ## Profile Summary
 
-I am a Computer Science undergraduate with a strong interest in Full Stack and Backend Development. My primary expertise lies in Java, Spring Boot, REST APIs, Hibernate, and MySQL. I enjoy building scalable web applications, solving Data Structures and Algorithms problems, and learning software engineering best practices.
+I am a Computer Science graduate passionate about building reliable, scalable, and efficient software applications. My primary focus is Java Backend Development, with hands-on experience in Java, Spring Boot, REST APIs, Hibernate, and MySQL.
 
-Currently, I am focused on strengthening my problem-solving skills, exploring system design concepts, and building industry-level projects that solve real-world problems.
+I enjoy solving complex problems through code, exploring software engineering principles, and turning ideas into practical applications. Currently, I am strengthening my knowledge of System Design, Spring Security, and Advanced DSA while building projects that reflect real-world software development practices.
 
-*  Aspiring Software Development Engineer (SDE)
-*  Currently learning System Design, Spring Security, and Advanced DSA
-*  Passionate about Backend Engineering and Full Stack Development
-*  Seeking Software Development and Backend Development Internship Opportunities
-
+- Aspiring Software Development Engineer (SDE)
+- Focused on Java Backend Development and Spring Boot
+- Exploring System Design, Spring Security, and Advanced DSA
+- Interested in scalable applications, clean code, and software architecture
+- Building practical projects to deepen my engineering skills
 ---
 
 ## Education
